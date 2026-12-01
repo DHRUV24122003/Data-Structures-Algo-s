@@ -14,7 +14,7 @@ public class MaxProfit {
             }
 
 
-            // K transactions complete ho chuki hain
+
             if (transactionsLeft == 0) {
                 return 0;
             }
