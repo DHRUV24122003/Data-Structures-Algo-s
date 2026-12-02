@@ -65,7 +65,7 @@ public class MaxProfit {
 
 
 
-            // buy == 0
+
             // Matlab hum already stock hold kar rahe hain
             else {
 
