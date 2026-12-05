@@ -10,7 +10,6 @@ public class editDistance {
             return s2.length() -j;
         }
 
-        //if s2 is finished then remaining characters of s1 need to be inserted
 
         if(j == s2.length()){
             return s1.length() -i;
