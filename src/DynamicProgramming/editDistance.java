@@ -3,7 +3,7 @@ package DynamicProgramming;
 public class editDistance {
 
     static int solve (String s1, String s2, int i , int j){
-        //if s1 is finished
+
         //s2's remaining characters need to be inserted
 
         if(i == s1.length()){
