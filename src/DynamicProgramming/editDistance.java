@@ -4,7 +4,7 @@ public class editDistance {
 
     static int solve (String s1, String s2, int i , int j){
 
-
+        //s2's remaining characters need to be inserted
 
         if(i == s1.length()){
             return s2.length() -j;
