@@ -15,7 +15,6 @@ public class editDistance {
             return s1.length() -i;
         }
 
-        //if chars are same
 
         if(s1.charAt(i) == s2.charAt(j)){
             return solve(s1, s2, i+1, j+1); //move ahead in both of the strings
