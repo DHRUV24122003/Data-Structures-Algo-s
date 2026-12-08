@@ -20,7 +20,7 @@ public class editDistance {
             return solve(s1, s2, i+1, j+1); //move ahead in both of the strings
         }
 
-        // else perform all the operations
+
 
         //insert
         int insert = 1+solve(s1, s2, i, j+1);
