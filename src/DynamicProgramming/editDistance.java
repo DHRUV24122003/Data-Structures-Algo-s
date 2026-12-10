@@ -25,7 +25,7 @@ public class editDistance {
 
         int insert = 1+solve(s1, s2, i, j+1);
 
-        //delete
+
         int delete = 1+solve(s1, s2, i+1, j);
 
         //replace
