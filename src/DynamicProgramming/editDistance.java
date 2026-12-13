@@ -28,7 +28,7 @@ public class editDistance {
 
         int delete = 1+solve(s1, s2, i+1, j);
 
-        //replace
+
         int replace = 1+solve(s1, s2, i+1, j+1);
         return Math.min(insert,Math.min(delete, replace));
 
