@@ -9,7 +9,7 @@ public class FriendsPairing {
             return n;
         }
 
-        // dp[i] = i friends ko arrange karne ke total ways
+
         long[] dp = new long[n + 1];
 
         dp[1] = 1;
