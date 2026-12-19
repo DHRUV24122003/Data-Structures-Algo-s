@@ -21,8 +21,6 @@ public class FriendsPairing {
 
             long single = dp[i - 1];
 
-
-            // Current friend kisi ek friend ke saath pair kare
             // uske paas (i - 1) choices hain
             long pair = (i - 1) * dp[i - 2];
 
