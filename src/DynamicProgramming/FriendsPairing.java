@@ -21,7 +21,7 @@ public class FriendsPairing {
 
             long single = dp[i - 1];
 
-            // uske paas (i - 1) choices hain
+
             long pair = (i - 1) * dp[i - 2];
 
             dp[i] = single + pair;
