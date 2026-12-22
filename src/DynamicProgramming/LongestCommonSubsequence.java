@@ -10,7 +10,6 @@ public class LongestCommonSubsequence {
         if(s1.charAt(i)==s2.charAt(j)){
             return 1+solve(s1,s2,i+1,j+1);
         }
-        //characters don't match
         int skipS1 = solve(s1,s2,i+1,j);
         int skipS2 = solve(s1,s2,i,j+1);
         return Math.max(skipS1,skipS2);
