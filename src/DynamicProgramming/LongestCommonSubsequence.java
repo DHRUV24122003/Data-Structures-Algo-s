@@ -6,7 +6,7 @@ public class LongestCommonSubsequence {
         if(i==s1.length() || j==s2.length()){
         return 0;
         }
-        //character match
+
         if(s1.charAt(i)==s2.charAt(j)){
             return 1+solve(s1,s2,i+1,j+1);
         }
