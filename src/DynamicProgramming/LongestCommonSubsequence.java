@@ -2,7 +2,7 @@ package DynamicProgramming;
 
 public class LongestCommonSubsequence {
     static int solve(String s1, String s2, int i , int j){
-    //base case
+
         if(i==s1.length() || j==s2.length()){
         return 0;
         }
