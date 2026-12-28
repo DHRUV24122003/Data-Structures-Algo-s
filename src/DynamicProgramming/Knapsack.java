@@ -9,7 +9,6 @@ public class Knapsack {
             return 0;
         }
 
-        //option 1 : don't take the current item
 
         int notTake = solve(index + 1, capacity, val, wt);
 
