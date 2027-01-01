@@ -11,7 +11,6 @@ public class Knapsack {
 
         int notTake = solve(index + 1, capacity, val, wt);
 
-        //option 2 : take the current item
         int Take = 0;
         if (wt[index] <= capacity) {
             Take = val[index]
